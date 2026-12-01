@@ -202,7 +202,8 @@ def main():
     args = parser.parse_args()
     output_path = ROOT / "棠梨煎雪_简易钢琴编配.mid"
     summary_path = ROOT / "arrangement_summary.json"
-    if (output_path.exists() or summary_path.exists()) and not args.replace:
+    leadsheet_path = ROOT / "leadsheet_normalized.json"
+    if any(path.exists() for path in (output_path, summary_path, leadsheet_path)) and not args.replace:
         raise SystemExit(f"Refusing to overwrite {output_path}")
 
     beat_rows = [
@@ -226,26 +227,95 @@ def main():
     _, vocal_source = read_notes(SOURCE_MELODY)
     _, instrumental_source = read_notes(SOURCE_INSTRUMENTAL)
     melody_notes = []
-    melody_source_counts = {"vocal": 0, "interlude_instrumental": 0}
+    melody_source_counts = {
+        "vocal": 0,
+        "intro_instrumental": 0,
+        "verse_instrumental": 0,
+        "interlude_instrumental": 0,
+    }
     for source_name, source_notes in (
         ("vocal", vocal_source),
-        ("interlude_instrumental", instrumental_source),
+        ("instrumental", instrumental_source),
     ):
         for start, end, pitch, _velocity in source_notes:
             start_step, end_step = quantize(start), quantize(end)
             end_step = max(start_step + 1, end_step)
             section = section_at(start_step, section_events, section_starts)
-            if source_name == "vocal" and section == "interlude":
-                continue
-            if source_name == "interlude_instrumental" and section != "interlude":
-                continue
-            melody_notes.append((start_step, end_step, pitch, start, source_name))
-            melody_source_counts[source_name] += 1
+            normalized_source = f"{section}_instrumental" if source_name == "instrumental" else source_name
+            melody_notes.append((start_step, end_step, pitch, start, normalized_source))
+            melody_source_counts[normalized_source] += 1
 
     accompaniment_notes = []
     final_step = max((end for _, end, _, _, _ in melody_notes), default=0)
     song_end_step = max(quantize(source_duration), final_step)
     bpm = (song_end_step / SUBBEATS_PER_BEAT) * 60.0 / source_duration
+
+    normalized_chords = []
+    for index, (start_step, symbol) in enumerate(chord_events):
+        end_step = chord_events[index + 1][0] if index + 1 < len(chord_events) else song_end_step
+        if end_step > start_step:
+            normalized_chords.append({
+                "start_subbeat": start_step,
+                "end_subbeat": end_step,
+                "symbol": symbol,
+            })
+    normalized_sections = []
+    raw_sections = read_intervals(SOURCE_STRUCTURE)
+    for index, (start, end, label) in enumerate(raw_sections):
+        start_step = quantize(start)
+        end_step = quantize(end)
+        if index + 1 < len(raw_sections):
+            end_step = min(end_step, quantize(raw_sections[index + 1][0]))
+        if end_step > start_step:
+            normalized_sections.append({
+                "start_subbeat": start_step,
+                "end_subbeat": end_step,
+                "label": label,
+            })
+    normalized_leadsheet = {
+        "schema_version": 1,
+        "title": "棠梨煎雪",
+        "source": {
+            "full_mix_score": str((SOURCE_DIR / "score.abc").relative_to(ROOT)),
+            "vocal_melody": str(SOURCE_MELODY.relative_to(ROOT)),
+            "instrumental_melody": str(SOURCE_INSTRUMENTAL.relative_to(ROOT)),
+            "chords": str(SOURCE_CHORDS.relative_to(ROOT)),
+            "beat_grid": str(SOURCE_BEATS.relative_to(ROOT)),
+            "sections": str(SOURCE_STRUCTURE.relative_to(ROOT)),
+        },
+        "key": "C# major",
+        "meter": [4, 4],
+        "tempo_bpm": round(bpm, 3),
+        "source_duration_seconds": source_duration,
+        "quantization": {
+            "unit": "sixteenth_note",
+            "subbeats_per_quarter": SUBBEATS_PER_BEAT,
+            "subbeats_per_bar": 16,
+            "midi_ticks_per_quarter": PPQ,
+        },
+        "selection_rule": (
+            "Retain every SheetSage2 vocal- and instrumental-melody note; "
+            "instrumental events are labelled by section."
+        ),
+        "sections": normalized_sections,
+        "melody": [
+            {
+                "start_subbeat": start,
+                "end_subbeat": end,
+                "pitch": pitch,
+                "source": source_name,
+            }
+            for start, end, pitch, _source_time, source_name in sorted(
+                melody_notes, key=lambda note: (note[0], note[2])
+            )
+        ],
+        "chords": normalized_chords,
+    }
+    leadsheet_mode = "w" if args.replace else "x"
+    with leadsheet_path.open(leadsheet_mode, encoding="utf-8") as stream:
+        json.dump(normalized_leadsheet, stream, indent=2, ensure_ascii=False)
+        stream.write("\n")
+
     for step in range(0, song_end_step, 2):
         chord = chord_at(step, chord_events, chord_starts)
         if chord is None:
@@ -345,6 +415,7 @@ def main():
         "source_chord_lab": str(SOURCE_CHORDS.relative_to(ROOT)),
         "source_beat_lab": str(SOURCE_BEATS.relative_to(ROOT)),
         "source_accompaniment_score": str(ACCOMPANIMENT_SCORE_DIR.relative_to(ROOT)),
+        "normalized_leadsheet": str(leadsheet_path.relative_to(ROOT)),
         "reference_style_midi": str(STYLE_MIDI.relative_to(ROOT)),
         "input_sha256": source_hashes,
         "tempo_bpm": round(bpm, 3),
@@ -371,8 +442,8 @@ def main():
         "style_reference_notes_per_beat": round(style_count / style_beats, 3),
         "output": str(output_path.relative_to(ROOT)),
         "arrangement": (
-            "Vocal melody outside the interlude; SheetSage2 instrumental melody "
-            "during the interlude. Eighth-note broken chords with alternating bass; "
+            "All SheetSage2 vocal and instrumental melody events are retained. "
+            "Eighth-note broken chords with alternating bass; "
             "chorus velocities are stronger."
         ),
     }

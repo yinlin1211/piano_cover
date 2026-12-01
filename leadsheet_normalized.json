@@ -1,0 +1,3619 @@
+{
+  "schema_version": 1,
+  "title": "棠梨煎雪",
+  "source": {
+    "full_mix_score": "source/sheetsage2_fullmix/score.abc",
+    "vocal_melody": "source/sheetsage2_fullmix/melody_vocal.mid",
+    "instrumental_melody": "source/sheetsage2_fullmix/melody_instrumental.mid",
+    "chords": "source/sheetsage2_fullmix/chord.lab",
+    "beat_grid": "source/sheetsage2_fullmix/beat.lab",
+    "sections": "source/sheetsage2_fullmix/structure.lab"
+  },
+  "key": "C# major",
+  "meter": [
+    4,
+    4
+  ],
+  "tempo_bpm": 90.942,
+  "source_duration_seconds": 245.76108333333335,
+  "quantization": {
+    "unit": "sixteenth_note",
+    "subbeats_per_quarter": 4,
+    "subbeats_per_bar": 16,
+    "midi_ticks_per_quarter": 480
+  },
+  "selection_rule": "Retain every SheetSage2 vocal- and instrumental-melody note; instrumental events are labelled by section.",
+  "sections": [
+    {
+      "start_subbeat": 0,
+      "end_subbeat": 16,
+      "label": "intro"
+    },
+    {
+      "start_subbeat": 16,
+      "end_subbeat": 160,
+      "label": "intro"
+    },
+    {
+      "start_subbeat": 160,
+      "end_subbeat": 304,
+      "label": "verse"
+    },
+    {
+      "start_subbeat": 304,
+      "end_subbeat": 444,
+      "label": "verse"
+    },
+    {
+      "start_subbeat": 444,
+      "end_subbeat": 576,
+      "label": "chorus"
+    },
+    {
+      "start_subbeat": 576,
+      "end_subbeat": 704,
+      "label": "chorus"
+    },
+    {
+      "start_subbeat": 704,
+      "end_subbeat": 848,
+      "label": "interlude"
+    },
+    {
+      "start_subbeat": 848,
+      "end_subbeat": 992,
+      "label": "verse"
+    },
+    {
+      "start_subbeat": 992,
+      "end_subbeat": 1120,
+      "label": "chorus"
+    },
+    {
+      "start_subbeat": 1120,
+      "end_subbeat": 1288,
+      "label": "chorus"
+    },
+    {
+      "start_subbeat": 1288,
+      "end_subbeat": 1432,
+      "label": "chorus"
+    },
+    {
+      "start_subbeat": 1432,
+      "end_subbeat": 1490,
+      "label": "outro"
+    }
+  ],
+  "melody": [
+    {
+      "start_subbeat": 16,
+      "end_subbeat": 18,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 18,
+      "end_subbeat": 20,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 20,
+      "end_subbeat": 22,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 22,
+      "end_subbeat": 24,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 24,
+      "end_subbeat": 26,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 26,
+      "end_subbeat": 28,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 28,
+      "end_subbeat": 30,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 30,
+      "end_subbeat": 32,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 32,
+      "end_subbeat": 34,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 34,
+      "end_subbeat": 36,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 36,
+      "end_subbeat": 38,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 38,
+      "end_subbeat": 40,
+      "pitch": 82,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 40,
+      "end_subbeat": 46,
+      "pitch": 85,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 48,
+      "end_subbeat": 50,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 50,
+      "end_subbeat": 52,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 52,
+      "end_subbeat": 54,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 54,
+      "end_subbeat": 56,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 56,
+      "end_subbeat": 58,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 58,
+      "end_subbeat": 60,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 60,
+      "end_subbeat": 62,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 62,
+      "end_subbeat": 64,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 64,
+      "end_subbeat": 66,
+      "pitch": 92,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 66,
+      "end_subbeat": 68,
+      "pitch": 94,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 68,
+      "end_subbeat": 70,
+      "pitch": 92,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 70,
+      "end_subbeat": 72,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 72,
+      "end_subbeat": 78,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 80,
+      "end_subbeat": 82,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 82,
+      "end_subbeat": 84,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 84,
+      "end_subbeat": 86,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 86,
+      "end_subbeat": 88,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 88,
+      "end_subbeat": 90,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 90,
+      "end_subbeat": 92,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 92,
+      "end_subbeat": 94,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 94,
+      "end_subbeat": 96,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 96,
+      "end_subbeat": 98,
+      "pitch": 92,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 98,
+      "end_subbeat": 100,
+      "pitch": 94,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 100,
+      "end_subbeat": 102,
+      "pitch": 92,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 102,
+      "end_subbeat": 104,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 104,
+      "end_subbeat": 110,
+      "pitch": 85,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 112,
+      "end_subbeat": 114,
+      "pitch": 80,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 114,
+      "end_subbeat": 116,
+      "pitch": 82,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 116,
+      "end_subbeat": 118,
+      "pitch": 85,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 118,
+      "end_subbeat": 120,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 120,
+      "end_subbeat": 122,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 122,
+      "end_subbeat": 123,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 123,
+      "end_subbeat": 124,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 124,
+      "end_subbeat": 126,
+      "pitch": 85,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 126,
+      "end_subbeat": 128,
+      "pitch": 82,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 128,
+      "end_subbeat": 140,
+      "pitch": 85,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 142,
+      "end_subbeat": 143,
+      "pitch": 89,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 143,
+      "end_subbeat": 144,
+      "pitch": 87,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 144,
+      "end_subbeat": 156,
+      "pitch": 92,
+      "source": "intro_instrumental"
+    },
+    {
+      "start_subbeat": 160,
+      "end_subbeat": 162,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 162,
+      "end_subbeat": 164,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 164,
+      "end_subbeat": 166,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 166,
+      "end_subbeat": 168,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 168,
+      "end_subbeat": 172,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 172,
+      "end_subbeat": 176,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 176,
+      "end_subbeat": 178,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 178,
+      "end_subbeat": 180,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 180,
+      "end_subbeat": 182,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 182,
+      "end_subbeat": 184,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 184,
+      "end_subbeat": 188,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 192,
+      "end_subbeat": 194,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 194,
+      "end_subbeat": 196,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 196,
+      "end_subbeat": 198,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 198,
+      "end_subbeat": 200,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 200,
+      "end_subbeat": 204,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 204,
+      "end_subbeat": 208,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 208,
+      "end_subbeat": 210,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 210,
+      "end_subbeat": 212,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 212,
+      "end_subbeat": 214,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 214,
+      "end_subbeat": 216,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 216,
+      "end_subbeat": 218,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 218,
+      "end_subbeat": 220,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 224,
+      "end_subbeat": 226,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 226,
+      "end_subbeat": 228,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 228,
+      "end_subbeat": 230,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 230,
+      "end_subbeat": 232,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 232,
+      "end_subbeat": 234,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 234,
+      "end_subbeat": 236,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 238,
+      "end_subbeat": 240,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 240,
+      "end_subbeat": 244,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 244,
+      "end_subbeat": 248,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 248,
+      "end_subbeat": 252,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 256,
+      "end_subbeat": 258,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 258,
+      "end_subbeat": 260,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 260,
+      "end_subbeat": 262,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 262,
+      "end_subbeat": 264,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 264,
+      "end_subbeat": 266,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 266,
+      "end_subbeat": 268,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 268,
+      "end_subbeat": 270,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 270,
+      "end_subbeat": 272,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 272,
+      "end_subbeat": 276,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 276,
+      "end_subbeat": 280,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 280,
+      "end_subbeat": 288,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 288,
+      "end_subbeat": 289,
+      "pitch": 82,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 289,
+      "end_subbeat": 290,
+      "pitch": 82,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 290,
+      "end_subbeat": 291,
+      "pitch": 82,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 291,
+      "end_subbeat": 292,
+      "pitch": 82,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 292,
+      "end_subbeat": 294,
+      "pitch": 80,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 294,
+      "end_subbeat": 295,
+      "pitch": 80,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 295,
+      "end_subbeat": 296,
+      "pitch": 82,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 296,
+      "end_subbeat": 298,
+      "pitch": 82,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 298,
+      "end_subbeat": 299,
+      "pitch": 85,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 299,
+      "end_subbeat": 300,
+      "pitch": 82,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 300,
+      "end_subbeat": 302,
+      "pitch": 87,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 302,
+      "end_subbeat": 304,
+      "pitch": 80,
+      "source": "verse_instrumental"
+    },
+    {
+      "start_subbeat": 304,
+      "end_subbeat": 306,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 306,
+      "end_subbeat": 308,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 308,
+      "end_subbeat": 312,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 312,
+      "end_subbeat": 316,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 316,
+      "end_subbeat": 318,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 318,
+      "end_subbeat": 320,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 320,
+      "end_subbeat": 322,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 322,
+      "end_subbeat": 324,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 324,
+      "end_subbeat": 328,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 328,
+      "end_subbeat": 332,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 336,
+      "end_subbeat": 340,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 340,
+      "end_subbeat": 344,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 344,
+      "end_subbeat": 348,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 348,
+      "end_subbeat": 350,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 350,
+      "end_subbeat": 352,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 352,
+      "end_subbeat": 354,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 354,
+      "end_subbeat": 356,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 356,
+      "end_subbeat": 360,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 360,
+      "end_subbeat": 364,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 368,
+      "end_subbeat": 370,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 370,
+      "end_subbeat": 372,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 372,
+      "end_subbeat": 376,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 376,
+      "end_subbeat": 380,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 380,
+      "end_subbeat": 384,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 384,
+      "end_subbeat": 386,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 386,
+      "end_subbeat": 388,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 388,
+      "end_subbeat": 392,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 392,
+      "end_subbeat": 396,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 400,
+      "end_subbeat": 402,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 402,
+      "end_subbeat": 404,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 404,
+      "end_subbeat": 406,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 406,
+      "end_subbeat": 408,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 408,
+      "end_subbeat": 411,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 411,
+      "end_subbeat": 414,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 414,
+      "end_subbeat": 418,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 418,
+      "end_subbeat": 420,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 420,
+      "end_subbeat": 428,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 436,
+      "end_subbeat": 440,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 440,
+      "end_subbeat": 444,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 444,
+      "end_subbeat": 446,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 446,
+      "end_subbeat": 448,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 448,
+      "end_subbeat": 450,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 450,
+      "end_subbeat": 452,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 452,
+      "end_subbeat": 454,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 454,
+      "end_subbeat": 456,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 456,
+      "end_subbeat": 458,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 458,
+      "end_subbeat": 460,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 460,
+      "end_subbeat": 462,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 462,
+      "end_subbeat": 464,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 464,
+      "end_subbeat": 466,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 466,
+      "end_subbeat": 468,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 468,
+      "end_subbeat": 472,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 476,
+      "end_subbeat": 478,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 478,
+      "end_subbeat": 480,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 480,
+      "end_subbeat": 482,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 482,
+      "end_subbeat": 484,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 484,
+      "end_subbeat": 486,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 486,
+      "end_subbeat": 488,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 488,
+      "end_subbeat": 490,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 490,
+      "end_subbeat": 492,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 492,
+      "end_subbeat": 494,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 494,
+      "end_subbeat": 496,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 496,
+      "end_subbeat": 498,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 498,
+      "end_subbeat": 500,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 500,
+      "end_subbeat": 504,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 508,
+      "end_subbeat": 510,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 510,
+      "end_subbeat": 514,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 514,
+      "end_subbeat": 516,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 516,
+      "end_subbeat": 520,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 520,
+      "end_subbeat": 524,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 528,
+      "end_subbeat": 530,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 530,
+      "end_subbeat": 534,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 534,
+      "end_subbeat": 536,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 536,
+      "end_subbeat": 540,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 544,
+      "end_subbeat": 546,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 546,
+      "end_subbeat": 548,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 548,
+      "end_subbeat": 550,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 550,
+      "end_subbeat": 552,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 552,
+      "end_subbeat": 554,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 554,
+      "end_subbeat": 556,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 556,
+      "end_subbeat": 558,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 558,
+      "end_subbeat": 560,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 560,
+      "end_subbeat": 562,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 562,
+      "end_subbeat": 564,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 564,
+      "end_subbeat": 566,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 566,
+      "end_subbeat": 568,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 568,
+      "end_subbeat": 570,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 570,
+      "end_subbeat": 574,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 576,
+      "end_subbeat": 578,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 578,
+      "end_subbeat": 580,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 580,
+      "end_subbeat": 582,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 582,
+      "end_subbeat": 584,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 584,
+      "end_subbeat": 586,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 586,
+      "end_subbeat": 588,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 588,
+      "end_subbeat": 590,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 590,
+      "end_subbeat": 592,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 592,
+      "end_subbeat": 594,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 594,
+      "end_subbeat": 596,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 596,
+      "end_subbeat": 598,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 598,
+      "end_subbeat": 600,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 600,
+      "end_subbeat": 604,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 608,
+      "end_subbeat": 610,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 610,
+      "end_subbeat": 612,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 612,
+      "end_subbeat": 614,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 614,
+      "end_subbeat": 616,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 616,
+      "end_subbeat": 618,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 618,
+      "end_subbeat": 620,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 620,
+      "end_subbeat": 622,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 622,
+      "end_subbeat": 624,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 624,
+      "end_subbeat": 626,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 626,
+      "end_subbeat": 628,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 628,
+      "end_subbeat": 630,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 630,
+      "end_subbeat": 632,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 632,
+      "end_subbeat": 636,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 640,
+      "end_subbeat": 642,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 642,
+      "end_subbeat": 646,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 646,
+      "end_subbeat": 648,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 648,
+      "end_subbeat": 652,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 656,
+      "end_subbeat": 658,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 658,
+      "end_subbeat": 662,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 662,
+      "end_subbeat": 664,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 664,
+      "end_subbeat": 668,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 672,
+      "end_subbeat": 674,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 674,
+      "end_subbeat": 676,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 676,
+      "end_subbeat": 678,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 678,
+      "end_subbeat": 680,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 680,
+      "end_subbeat": 682,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 682,
+      "end_subbeat": 684,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 684,
+      "end_subbeat": 686,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 686,
+      "end_subbeat": 688,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 688,
+      "end_subbeat": 690,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 690,
+      "end_subbeat": 692,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 692,
+      "end_subbeat": 694,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 694,
+      "end_subbeat": 696,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 696,
+      "end_subbeat": 698,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 698,
+      "end_subbeat": 702,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 704,
+      "end_subbeat": 712,
+      "pitch": 89,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 714,
+      "end_subbeat": 716,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 716,
+      "end_subbeat": 718,
+      "pitch": 89,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 718,
+      "end_subbeat": 720,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 720,
+      "end_subbeat": 723,
+      "pitch": 85,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 723,
+      "end_subbeat": 724,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 724,
+      "end_subbeat": 732,
+      "pitch": 85,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 734,
+      "end_subbeat": 736,
+      "pitch": 80,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 736,
+      "end_subbeat": 744,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 746,
+      "end_subbeat": 748,
+      "pitch": 85,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 748,
+      "end_subbeat": 750,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 750,
+      "end_subbeat": 752,
+      "pitch": 92,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 752,
+      "end_subbeat": 764,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 768,
+      "end_subbeat": 770,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 770,
+      "end_subbeat": 776,
+      "pitch": 89,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 778,
+      "end_subbeat": 780,
+      "pitch": 92,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 780,
+      "end_subbeat": 782,
+      "pitch": 94,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 782,
+      "end_subbeat": 784,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 784,
+      "end_subbeat": 796,
+      "pitch": 85,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 798,
+      "end_subbeat": 800,
+      "pitch": 80,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 800,
+      "end_subbeat": 802,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 802,
+      "end_subbeat": 804,
+      "pitch": 85,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 804,
+      "end_subbeat": 806,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 806,
+      "end_subbeat": 808,
+      "pitch": 92,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 808,
+      "end_subbeat": 812,
+      "pitch": 89,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 814,
+      "end_subbeat": 816,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 816,
+      "end_subbeat": 832,
+      "pitch": 85,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 832,
+      "end_subbeat": 833,
+      "pitch": 80,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 833,
+      "end_subbeat": 834,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 834,
+      "end_subbeat": 835,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 835,
+      "end_subbeat": 836,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 836,
+      "end_subbeat": 837,
+      "pitch": 80,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 838,
+      "end_subbeat": 839,
+      "pitch": 80,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 839,
+      "end_subbeat": 840,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 840,
+      "end_subbeat": 842,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 842,
+      "end_subbeat": 843,
+      "pitch": 80,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 843,
+      "end_subbeat": 844,
+      "pitch": 82,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 844,
+      "end_subbeat": 846,
+      "pitch": 87,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 846,
+      "end_subbeat": 848,
+      "pitch": 80,
+      "source": "interlude_instrumental"
+    },
+    {
+      "start_subbeat": 848,
+      "end_subbeat": 850,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 850,
+      "end_subbeat": 852,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 852,
+      "end_subbeat": 856,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 856,
+      "end_subbeat": 860,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 860,
+      "end_subbeat": 862,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 862,
+      "end_subbeat": 864,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 864,
+      "end_subbeat": 866,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 866,
+      "end_subbeat": 868,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 868,
+      "end_subbeat": 872,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 872,
+      "end_subbeat": 876,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 880,
+      "end_subbeat": 884,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 884,
+      "end_subbeat": 888,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 888,
+      "end_subbeat": 892,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 892,
+      "end_subbeat": 894,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 894,
+      "end_subbeat": 896,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 896,
+      "end_subbeat": 898,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 898,
+      "end_subbeat": 900,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 900,
+      "end_subbeat": 904,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 904,
+      "end_subbeat": 908,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 912,
+      "end_subbeat": 914,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 914,
+      "end_subbeat": 916,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 916,
+      "end_subbeat": 920,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 920,
+      "end_subbeat": 924,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 924,
+      "end_subbeat": 928,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 928,
+      "end_subbeat": 930,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 930,
+      "end_subbeat": 932,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 932,
+      "end_subbeat": 936,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 936,
+      "end_subbeat": 940,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 944,
+      "end_subbeat": 946,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 946,
+      "end_subbeat": 948,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 948,
+      "end_subbeat": 950,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 950,
+      "end_subbeat": 952,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 952,
+      "end_subbeat": 955,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 955,
+      "end_subbeat": 958,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 958,
+      "end_subbeat": 962,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 962,
+      "end_subbeat": 964,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 964,
+      "end_subbeat": 972,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 980,
+      "end_subbeat": 984,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 984,
+      "end_subbeat": 988,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 988,
+      "end_subbeat": 992,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 992,
+      "end_subbeat": 994,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 994,
+      "end_subbeat": 996,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 996,
+      "end_subbeat": 998,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 998,
+      "end_subbeat": 1000,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1000,
+      "end_subbeat": 1002,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1002,
+      "end_subbeat": 1004,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1004,
+      "end_subbeat": 1006,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1006,
+      "end_subbeat": 1008,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1008,
+      "end_subbeat": 1010,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1010,
+      "end_subbeat": 1012,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1012,
+      "end_subbeat": 1014,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1014,
+      "end_subbeat": 1016,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1016,
+      "end_subbeat": 1020,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1024,
+      "end_subbeat": 1026,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1026,
+      "end_subbeat": 1028,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1028,
+      "end_subbeat": 1030,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1030,
+      "end_subbeat": 1032,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1032,
+      "end_subbeat": 1034,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1034,
+      "end_subbeat": 1036,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1036,
+      "end_subbeat": 1038,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1038,
+      "end_subbeat": 1040,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1040,
+      "end_subbeat": 1042,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1042,
+      "end_subbeat": 1044,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1044,
+      "end_subbeat": 1046,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1046,
+      "end_subbeat": 1048,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1048,
+      "end_subbeat": 1052,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1056,
+      "end_subbeat": 1058,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1058,
+      "end_subbeat": 1062,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1062,
+      "end_subbeat": 1064,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1064,
+      "end_subbeat": 1068,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1072,
+      "end_subbeat": 1074,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1074,
+      "end_subbeat": 1078,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1078,
+      "end_subbeat": 1080,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1080,
+      "end_subbeat": 1084,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1088,
+      "end_subbeat": 1090,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1090,
+      "end_subbeat": 1092,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1092,
+      "end_subbeat": 1094,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1094,
+      "end_subbeat": 1096,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1096,
+      "end_subbeat": 1098,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1098,
+      "end_subbeat": 1100,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1100,
+      "end_subbeat": 1102,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1102,
+      "end_subbeat": 1104,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1104,
+      "end_subbeat": 1106,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1106,
+      "end_subbeat": 1108,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1108,
+      "end_subbeat": 1110,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1110,
+      "end_subbeat": 1112,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1112,
+      "end_subbeat": 1114,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1114,
+      "end_subbeat": 1118,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1120,
+      "end_subbeat": 1122,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1122,
+      "end_subbeat": 1124,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1124,
+      "end_subbeat": 1126,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1126,
+      "end_subbeat": 1128,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1128,
+      "end_subbeat": 1130,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1130,
+      "end_subbeat": 1132,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1132,
+      "end_subbeat": 1134,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1134,
+      "end_subbeat": 1136,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1136,
+      "end_subbeat": 1138,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1138,
+      "end_subbeat": 1140,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1140,
+      "end_subbeat": 1142,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1142,
+      "end_subbeat": 1144,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1144,
+      "end_subbeat": 1148,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1152,
+      "end_subbeat": 1154,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1154,
+      "end_subbeat": 1156,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1156,
+      "end_subbeat": 1158,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1158,
+      "end_subbeat": 1160,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1160,
+      "end_subbeat": 1162,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1162,
+      "end_subbeat": 1164,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1164,
+      "end_subbeat": 1166,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1166,
+      "end_subbeat": 1168,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1168,
+      "end_subbeat": 1170,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1170,
+      "end_subbeat": 1172,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1172,
+      "end_subbeat": 1174,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1174,
+      "end_subbeat": 1176,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1176,
+      "end_subbeat": 1180,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1184,
+      "end_subbeat": 1186,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1186,
+      "end_subbeat": 1190,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1190,
+      "end_subbeat": 1192,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1192,
+      "end_subbeat": 1196,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1200,
+      "end_subbeat": 1202,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1202,
+      "end_subbeat": 1206,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1206,
+      "end_subbeat": 1208,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1208,
+      "end_subbeat": 1212,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1216,
+      "end_subbeat": 1218,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1218,
+      "end_subbeat": 1220,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1220,
+      "end_subbeat": 1222,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1222,
+      "end_subbeat": 1224,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1224,
+      "end_subbeat": 1226,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1226,
+      "end_subbeat": 1228,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1228,
+      "end_subbeat": 1230,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1230,
+      "end_subbeat": 1232,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1232,
+      "end_subbeat": 1234,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1234,
+      "end_subbeat": 1236,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1236,
+      "end_subbeat": 1238,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1238,
+      "end_subbeat": 1240,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1240,
+      "end_subbeat": 1242,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1242,
+      "end_subbeat": 1248,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1288,
+      "end_subbeat": 1290,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1290,
+      "end_subbeat": 1292,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1292,
+      "end_subbeat": 1294,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1294,
+      "end_subbeat": 1296,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1296,
+      "end_subbeat": 1298,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1298,
+      "end_subbeat": 1300,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1300,
+      "end_subbeat": 1302,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1302,
+      "end_subbeat": 1304,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1304,
+      "end_subbeat": 1306,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1306,
+      "end_subbeat": 1308,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1308,
+      "end_subbeat": 1310,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1310,
+      "end_subbeat": 1312,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1312,
+      "end_subbeat": 1314,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1314,
+      "end_subbeat": 1316,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1316,
+      "end_subbeat": 1320,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1320,
+      "end_subbeat": 1322,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1322,
+      "end_subbeat": 1324,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1324,
+      "end_subbeat": 1326,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1326,
+      "end_subbeat": 1328,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1328,
+      "end_subbeat": 1330,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1330,
+      "end_subbeat": 1332,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1332,
+      "end_subbeat": 1334,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1334,
+      "end_subbeat": 1336,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1336,
+      "end_subbeat": 1338,
+      "pitch": 82,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1338,
+      "end_subbeat": 1340,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1340,
+      "end_subbeat": 1342,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1342,
+      "end_subbeat": 1344,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1344,
+      "end_subbeat": 1348,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1348,
+      "end_subbeat": 1352,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1372,
+      "end_subbeat": 1374,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1374,
+      "end_subbeat": 1376,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1376,
+      "end_subbeat": 1378,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1378,
+      "end_subbeat": 1380,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1380,
+      "end_subbeat": 1384,
+      "pitch": 80,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1384,
+      "end_subbeat": 1388,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1388,
+      "end_subbeat": 1392,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1398,
+      "end_subbeat": 1400,
+      "pitch": 68,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1400,
+      "end_subbeat": 1404,
+      "pitch": 70,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1404,
+      "end_subbeat": 1406,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1406,
+      "end_subbeat": 1408,
+      "pitch": 77,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1408,
+      "end_subbeat": 1414,
+      "pitch": 75,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1418,
+      "end_subbeat": 1420,
+      "pitch": 73,
+      "source": "vocal"
+    },
+    {
+      "start_subbeat": 1420,
+      "end_subbeat": 1428,
+      "pitch": 73,
+      "source": "vocal"
+    }
+  ],
+  "chords": [
+    {
+      "start_subbeat": 0,
+      "end_subbeat": 16,
+      "symbol": "N"
+    },
+    {
+      "start_subbeat": 16,
+      "end_subbeat": 32,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 32,
+      "end_subbeat": 48,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 48,
+      "end_subbeat": 64,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 64,
+      "end_subbeat": 80,
+      "symbol": "G#:sus4"
+    },
+    {
+      "start_subbeat": 80,
+      "end_subbeat": 96,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 96,
+      "end_subbeat": 112,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 112,
+      "end_subbeat": 120,
+      "symbol": "F#:maj"
+    },
+    {
+      "start_subbeat": 120,
+      "end_subbeat": 128,
+      "symbol": "G#:sus4"
+    },
+    {
+      "start_subbeat": 128,
+      "end_subbeat": 176,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 176,
+      "end_subbeat": 192,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 192,
+      "end_subbeat": 208,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 208,
+      "end_subbeat": 224,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 224,
+      "end_subbeat": 232,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 232,
+      "end_subbeat": 240,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 240,
+      "end_subbeat": 244,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 244,
+      "end_subbeat": 248,
+      "symbol": "G#:maj/3"
+    },
+    {
+      "start_subbeat": 248,
+      "end_subbeat": 256,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 256,
+      "end_subbeat": 264,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 264,
+      "end_subbeat": 272,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 272,
+      "end_subbeat": 288,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 288,
+      "end_subbeat": 296,
+      "symbol": "G#:min"
+    },
+    {
+      "start_subbeat": 296,
+      "end_subbeat": 304,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 304,
+      "end_subbeat": 320,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 320,
+      "end_subbeat": 328,
+      "symbol": "F:min7"
+    },
+    {
+      "start_subbeat": 328,
+      "end_subbeat": 336,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 336,
+      "end_subbeat": 344,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 344,
+      "end_subbeat": 352,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 352,
+      "end_subbeat": 360,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 360,
+      "end_subbeat": 364,
+      "symbol": "G#:min6"
+    },
+    {
+      "start_subbeat": 364,
+      "end_subbeat": 368,
+      "symbol": "C#:7"
+    },
+    {
+      "start_subbeat": 368,
+      "end_subbeat": 376,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 376,
+      "end_subbeat": 384,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 384,
+      "end_subbeat": 388,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 388,
+      "end_subbeat": 392,
+      "symbol": "G#:maj6"
+    },
+    {
+      "start_subbeat": 392,
+      "end_subbeat": 400,
+      "symbol": "G:hdim7"
+    },
+    {
+      "start_subbeat": 400,
+      "end_subbeat": 408,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 408,
+      "end_subbeat": 416,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 416,
+      "end_subbeat": 432,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 432,
+      "end_subbeat": 440,
+      "symbol": "G#:min"
+    },
+    {
+      "start_subbeat": 440,
+      "end_subbeat": 444,
+      "symbol": "C#:7"
+    },
+    {
+      "start_subbeat": 444,
+      "end_subbeat": 460,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 460,
+      "end_subbeat": 468,
+      "symbol": "F:min7"
+    },
+    {
+      "start_subbeat": 468,
+      "end_subbeat": 476,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 476,
+      "end_subbeat": 484,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 484,
+      "end_subbeat": 492,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 492,
+      "end_subbeat": 500,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 500,
+      "end_subbeat": 504,
+      "symbol": "G#:min6"
+    },
+    {
+      "start_subbeat": 504,
+      "end_subbeat": 508,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 508,
+      "end_subbeat": 520,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 520,
+      "end_subbeat": 528,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 528,
+      "end_subbeat": 532,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 532,
+      "end_subbeat": 536,
+      "symbol": "G#:maj6"
+    },
+    {
+      "start_subbeat": 536,
+      "end_subbeat": 544,
+      "symbol": "D#:7/3"
+    },
+    {
+      "start_subbeat": 544,
+      "end_subbeat": 552,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 552,
+      "end_subbeat": 560,
+      "symbol": "C#:maj/3"
+    },
+    {
+      "start_subbeat": 560,
+      "end_subbeat": 568,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 568,
+      "end_subbeat": 576,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 576,
+      "end_subbeat": 592,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 592,
+      "end_subbeat": 600,
+      "symbol": "F:min7"
+    },
+    {
+      "start_subbeat": 600,
+      "end_subbeat": 608,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 608,
+      "end_subbeat": 616,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 616,
+      "end_subbeat": 624,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 624,
+      "end_subbeat": 632,
+      "symbol": "C#:maj7"
+    },
+    {
+      "start_subbeat": 632,
+      "end_subbeat": 636,
+      "symbol": "G#:min6"
+    },
+    {
+      "start_subbeat": 636,
+      "end_subbeat": 640,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 640,
+      "end_subbeat": 648,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 648,
+      "end_subbeat": 656,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 656,
+      "end_subbeat": 660,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 660,
+      "end_subbeat": 664,
+      "symbol": "G#:maj6"
+    },
+    {
+      "start_subbeat": 664,
+      "end_subbeat": 672,
+      "symbol": "D#:7/3"
+    },
+    {
+      "start_subbeat": 672,
+      "end_subbeat": 680,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 680,
+      "end_subbeat": 688,
+      "symbol": "C#:maj/3"
+    },
+    {
+      "start_subbeat": 688,
+      "end_subbeat": 692,
+      "symbol": "F#:maj"
+    },
+    {
+      "start_subbeat": 692,
+      "end_subbeat": 696,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 696,
+      "end_subbeat": 720,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 720,
+      "end_subbeat": 736,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 736,
+      "end_subbeat": 752,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 752,
+      "end_subbeat": 768,
+      "symbol": "G#:sus4"
+    },
+    {
+      "start_subbeat": 768,
+      "end_subbeat": 784,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 784,
+      "end_subbeat": 800,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 800,
+      "end_subbeat": 808,
+      "symbol": "F#:maj"
+    },
+    {
+      "start_subbeat": 808,
+      "end_subbeat": 816,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 816,
+      "end_subbeat": 832,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 832,
+      "end_subbeat": 840,
+      "symbol": "G#:min"
+    },
+    {
+      "start_subbeat": 840,
+      "end_subbeat": 848,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 848,
+      "end_subbeat": 864,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 864,
+      "end_subbeat": 872,
+      "symbol": "F:min7"
+    },
+    {
+      "start_subbeat": 872,
+      "end_subbeat": 880,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 880,
+      "end_subbeat": 888,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 888,
+      "end_subbeat": 896,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 896,
+      "end_subbeat": 904,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 904,
+      "end_subbeat": 908,
+      "symbol": "G#:min6"
+    },
+    {
+      "start_subbeat": 908,
+      "end_subbeat": 912,
+      "symbol": "C#:7"
+    },
+    {
+      "start_subbeat": 912,
+      "end_subbeat": 920,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 920,
+      "end_subbeat": 928,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 928,
+      "end_subbeat": 932,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 932,
+      "end_subbeat": 936,
+      "symbol": "G#:maj6"
+    },
+    {
+      "start_subbeat": 936,
+      "end_subbeat": 944,
+      "symbol": "G:hdim7"
+    },
+    {
+      "start_subbeat": 944,
+      "end_subbeat": 952,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 952,
+      "end_subbeat": 960,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 960,
+      "end_subbeat": 976,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 976,
+      "end_subbeat": 984,
+      "symbol": "G#:min"
+    },
+    {
+      "start_subbeat": 984,
+      "end_subbeat": 992,
+      "symbol": "C#:7"
+    },
+    {
+      "start_subbeat": 992,
+      "end_subbeat": 1008,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 1008,
+      "end_subbeat": 1016,
+      "symbol": "F:min7"
+    },
+    {
+      "start_subbeat": 1016,
+      "end_subbeat": 1024,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 1024,
+      "end_subbeat": 1032,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 1032,
+      "end_subbeat": 1040,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1040,
+      "end_subbeat": 1048,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 1048,
+      "end_subbeat": 1052,
+      "symbol": "G#:min6"
+    },
+    {
+      "start_subbeat": 1052,
+      "end_subbeat": 1056,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 1056,
+      "end_subbeat": 1064,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 1064,
+      "end_subbeat": 1072,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1072,
+      "end_subbeat": 1076,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 1076,
+      "end_subbeat": 1080,
+      "symbol": "G#:maj6"
+    },
+    {
+      "start_subbeat": 1080,
+      "end_subbeat": 1088,
+      "symbol": "D#:7/3"
+    },
+    {
+      "start_subbeat": 1088,
+      "end_subbeat": 1096,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 1096,
+      "end_subbeat": 1104,
+      "symbol": "C#:maj/3"
+    },
+    {
+      "start_subbeat": 1104,
+      "end_subbeat": 1112,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 1112,
+      "end_subbeat": 1120,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1120,
+      "end_subbeat": 1136,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 1136,
+      "end_subbeat": 1144,
+      "symbol": "F:min7"
+    },
+    {
+      "start_subbeat": 1144,
+      "end_subbeat": 1152,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 1152,
+      "end_subbeat": 1160,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 1160,
+      "end_subbeat": 1168,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1168,
+      "end_subbeat": 1176,
+      "symbol": "C#:maj7"
+    },
+    {
+      "start_subbeat": 1176,
+      "end_subbeat": 1180,
+      "symbol": "G#:min6"
+    },
+    {
+      "start_subbeat": 1180,
+      "end_subbeat": 1184,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 1184,
+      "end_subbeat": 1192,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 1192,
+      "end_subbeat": 1200,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1200,
+      "end_subbeat": 1204,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 1204,
+      "end_subbeat": 1208,
+      "symbol": "G#:maj6"
+    },
+    {
+      "start_subbeat": 1208,
+      "end_subbeat": 1216,
+      "symbol": "D#:7/3"
+    },
+    {
+      "start_subbeat": 1216,
+      "end_subbeat": 1224,
+      "symbol": "D#:min7"
+    },
+    {
+      "start_subbeat": 1224,
+      "end_subbeat": 1232,
+      "symbol": "C#:maj/3"
+    },
+    {
+      "start_subbeat": 1232,
+      "end_subbeat": 1236,
+      "symbol": "F#:maj"
+    },
+    {
+      "start_subbeat": 1236,
+      "end_subbeat": 1240,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1240,
+      "end_subbeat": 1288,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 1288,
+      "end_subbeat": 1304,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 1304,
+      "end_subbeat": 1316,
+      "symbol": "C#:maj/3"
+    },
+    {
+      "start_subbeat": 1316,
+      "end_subbeat": 1320,
+      "symbol": "A#:min"
+    },
+    {
+      "start_subbeat": 1320,
+      "end_subbeat": 1328,
+      "symbol": "D#:min"
+    },
+    {
+      "start_subbeat": 1328,
+      "end_subbeat": 1336,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1336,
+      "end_subbeat": 1372,
+      "symbol": "C#:maj"
+    },
+    {
+      "start_subbeat": 1372,
+      "end_subbeat": 1380,
+      "symbol": "F#:maj7"
+    },
+    {
+      "start_subbeat": 1380,
+      "end_subbeat": 1388,
+      "symbol": "A#:min7"
+    },
+    {
+      "start_subbeat": 1388,
+      "end_subbeat": 1400,
+      "symbol": "D#:7/3"
+    },
+    {
+      "start_subbeat": 1400,
+      "end_subbeat": 1408,
+      "symbol": "D#:min"
+    },
+    {
+      "start_subbeat": 1408,
+      "end_subbeat": 1420,
+      "symbol": "G#:maj"
+    },
+    {
+      "start_subbeat": 1420,
+      "end_subbeat": 1490,
+      "symbol": "C#:maj7"
+    }
+  ]
+}

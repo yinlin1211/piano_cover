@@ -4,6 +4,7 @@
   "source_chord_lab": "source/sheetsage2_fullmix/chord.lab",
   "source_beat_lab": "source/sheetsage2_fullmix/beat.lab",
   "source_accompaniment_score": "source/sheetsage2_accompaniment",
+  "normalized_leadsheet": "leadsheet_normalized.json",
   "reference_style_midi": "source/style_reference_v01.mid",
   "input_sha256": {
     "melody_vocal.mid": "bc503dee7df5dc82a9080f9f6010b9eb987db68d0a506746f21eca05bed996c3",
@@ -20,13 +21,15 @@
   "meter": "4/4",
   "key": "C# major",
   "quantization": "1/16 note; one beat is four subbeats",
-  "melody_notes_retained": 398,
+  "melody_notes_retained": 462,
   "melody_source_counts": {
     "vocal": 359,
+    "intro_instrumental": 52,
+    "verse_instrumental": 12,
     "interlude_instrumental": 39
   },
   "arpeggio_notes": 737,
-  "total_notes": 1135,
+  "total_notes": 1199,
   "pitch_range": [
     37,
     94
@@ -37,5 +40,5 @@
   "style_reference_beats": 452.002,
   "style_reference_notes_per_beat": 3.319,
   "output": "棠梨煎雪_简易钢琴编配.mid",
-  "arrangement": "Vocal melody outside the interlude; SheetSage2 instrumental melody during the interlude. Eighth-note broken chords with alternating bass; chorus velocities are stronger."
+  "arrangement": "All SheetSage2 vocal and instrumental melody events are retained. Eighth-note broken chords with alternating bass; chorus velocities are stronger."
 }
