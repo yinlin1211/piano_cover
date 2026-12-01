@@ -1,11 +1,14 @@
 # 棠梨煎雪：简易钢琴编配
 
-本仓库包含 SheetSage2 乐谱、一个疏朗的钢琴编配 MIDI 和对应的编配脚本。未上传原曲音频或 Demucs 分离音轨。
+本仓库包含《棠梨煎雪》和《眉间雪》的 SheetSage2 乐谱、双手钢琴编配 MusicXML、MIDI 和复现脚本。未上传原曲音频或 Demucs 分离音轨。
+
+《眉间雪》的独立钢琴编配和数据说明见 [`meijianxue/README.md`](meijianxue/README.md)；两首歌的输入数据与输出目录分开保存，不混用。
 
 ## 文件
 
 - `棠梨煎雪_简易钢琴编配.mid`：钢琴版成品，单钢琴轨，含旋律与分解和弦伴奏。
 - `棠梨煎雪_钢琴谱.musicxml`：可在 MuseScore 等软件打开的双手钢琴总谱。
+- `meijianxue/眉间雪_钢琴谱.musicxml`：《眉间雪》双手钢琴总谱，保留识别到的 9/8 变拍。
 - `source/sheetsage2_fullmix/`：**全混音 SheetSage2 乐谱**，编配主要来源。包含 `score.abc`、旋律 MIDI、人声/器乐旋律分轨、和弦、节拍、结构和识别事件。
 - `source/sheetsage2_accompaniment/`：**Demucs 去人声伴奏的 SheetSage2 乐谱**，用于核对和弦。也包含 ABC、MIDI 和识别事件。
 - `source/style_reference_v01.mid`：《眉间雪》PiCoGen2 v01 钢琴 MIDI，作为编曲疏密与织体参考。
@@ -14,6 +17,8 @@
 - `scripts/arrange_piano.py`：可复现的 MIDI 编配脚本。
 - `scripts/export_musicxml.py`：将规范化 lead sheet 编成右手旋律/和弦填充与左手低音，并导出 MusicXML。
 - `WORKFLOW.md`：SheetSage2 输出、lead-sheet 规范化和钢琴编配的完整流程。
+
+《眉间雪》输出：[`meijianxue/眉间雪_钢琴谱.musicxml`](meijianxue/眉间雪_钢琴谱.musicxml)，保留 9/8 变拍。
 
 ## 旋律完整性
 

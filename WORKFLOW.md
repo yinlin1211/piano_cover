@@ -91,3 +91,25 @@ python scripts/arrange_piano.py --replace
 ```
 
 原曲音频未放入仓库。模型的错误音、漏音和和弦误判仍需人工听审；这里的校验只证明文件结构、节拍网格和时长符合设定，不等同于乐理准确性评估。
+
+## 5. 双手 MusicXML
+
+`scripts/export_musicxml.py` 读取规范化 lead sheet，生成标准 piano grand staff：
+
+- 高音谱表 voice 1：完整 SheetSage2 旋律。
+- 高音谱表 voice 2：旋律之间的八分音符分解和弦填充。
+- 低音谱表 voice 3：每两拍交替根音/五度低音。
+- 和弦符号沿旋律声部时间线放置；跨拍延长音拆分为标准音符并加 tie。
+- 各曲目使用自己的调性、速度、段落和小节表；眉间雪保留 9/8 与 SheetSage2 downbeat 推得的不完整小节。
+
+以眉间雪为例，从仓库根目录运行：
+
+```bash
+python scripts/prepare_meijianxue_leadsheet.py
+python scripts/export_musicxml.py \
+  --leadsheet meijianxue/leadsheet_normalized.json \
+  --output meijianxue/眉间雪_钢琴谱.musicxml \
+  --title "眉间雪 - 钢琴编配"
+```
+
+MusicXML 用 `musicxml2ly` 解析并通过 LilyPond PDF 排版检查。检查证明文件可以被谱面软件读取和排版，不代表 SheetSage2 音高及和弦已人工校正。

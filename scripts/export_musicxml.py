@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 
+import mir_eval.chord
+
 from arrange_piano import chord_voicing, pitch_at_or_above
 
 
@@ -45,6 +47,7 @@ CHORD_KINDS = {
     "min6": ("minor-sixth", "m6"),
     "sus2": ("suspended-second", "sus2"),
     "sus4": ("suspended-fourth", "sus4"),
+    "sus4(b7)": ("suspended-fourth", "7sus4"),
     "hdim7": ("half-diminished", "m7b5"),
     "dim": ("diminished", "dim"),
     "dim7": ("diminished-seventh", "dim7"),
@@ -104,7 +107,10 @@ def chord_components(symbol: str):
         raise ValueError(f"Unsupported chord quality {quality!r} in {symbol!r}")
     bass_pc = None
     if bass_interval:
-        bass_pc = (chord_pitch_class(root) + int(bass_interval)) % 12
+        encoded_root, _bitmap, encoded_bass = mir_eval.chord.encode(
+            symbol, reduce_extended_chords=True
+        )
+        bass_pc = (int(encoded_root) + int(encoded_bass)) % 12
     return root, quality, bass_pc
 
 
@@ -128,6 +134,7 @@ def chord_label(symbol: str) -> str:
         "min6": "m6",
         "sus2": "sus2",
         "sus4": "sus4",
+        "sus4(b7)": "7sus4",
         "hdim7": "m7b5",
         "dim": "dim",
         "dim7": "dim7",
@@ -152,16 +159,13 @@ def add_root(parent, tag, pitch_class: int):
     return node
 
 
-def add_chord_label(measure, chord, relative_offset):
-    symbol = chord["symbol"]
+def add_chord_label(measure, symbol):
     if symbol in {"N", "X", "?"}:
         return
     direction = add(measure, "direction", attrs={"placement": "above"})
     direction_type = add(direction, "direction-type")
     words = add(direction_type, "words", chord_label(symbol))
     words.set("font-weight", "bold")
-    if relative_offset:
-        add(direction, "offset", relative_offset)
     add(direction, "staff", 1)
 
 
@@ -184,14 +188,18 @@ def add_direction(measure, offset, section=None, tempo=None):
     add(direction, "staff", 1)
 
 
-def split_note(note, start, end):
+def split_note(note, start, end, breakpoints=()):
     """Split at beat boundaries and into standard/dotted note values."""
     cursor = start
     original_start = note["start_subbeat"]
     original_end = note["end_subbeat"]
+    breakpoints = sorted(point for point in breakpoints if start < point < end)
     pieces = []
     while cursor < end:
         beat_end = min(end, ((cursor // STEPS_PER_QUARTER) + 1) * STEPS_PER_QUARTER)
+        later_breakpoints = [point for point in breakpoints if point > cursor]
+        if later_breakpoints:
+            beat_end = min(beat_end, later_breakpoints[0])
         remaining = beat_end - cursor
         duration, note_type, dots = next(
             item for item in NOTATION_DURATIONS if item[0] <= remaining
@@ -253,22 +261,35 @@ def make_rest(parent, duration, note_type, staff, voice, dots=0):
     return note
 
 
-def fill_staff(measure, notes, measure_start, measure_end, staff, voice, stem):
+def fill_staff(measure, notes, measure_start, measure_end, staff, voice, stem,
+               chord_markers=None):
+    chord_markers = chord_markers or {}
+    marker_steps = sorted(
+        step for step in chord_markers if measure_start <= step < measure_end
+    )
     pieces = []
     for note in notes:
         start = max(note["start_subbeat"], measure_start)
         end = min(note["end_subbeat"], measure_end)
         if end <= start:
             continue
-        pieces.extend(split_note(note, start, end))
+        pieces.extend(split_note(note, start, end, marker_steps))
     pieces.sort(key=lambda piece: (piece["start"], piece["pitch"]))
 
     cursor = measure_start
+    marker_index = 0
     for piece in pieces:
         if piece["start"] < cursor:
             raise ValueError(
                 f"Overlapping notes on staff {staff} near subbeat {piece['start']}"
             )
+        while marker_index < len(marker_steps) and marker_steps[marker_index] <= piece["start"]:
+            marker = marker_steps[marker_index]
+            if marker > cursor:
+                emit_rest(measure, marker - cursor, staff, voice)
+                cursor = marker
+            add_chord_label(measure, chord_markers[marker])
+            marker_index += 1
         if piece["start"] > cursor:
             emit_rest(measure, piece["start"] - cursor, staff, voice)
         make_note(
@@ -284,6 +305,13 @@ def fill_staff(measure, notes, measure_start, measure_end, staff, voice, stem):
             stem=stem,
         )
         cursor = piece["end"]
+    while marker_index < len(marker_steps):
+        marker = marker_steps[marker_index]
+        if marker > cursor:
+            emit_rest(measure, marker - cursor, staff, voice)
+            cursor = marker
+        add_chord_label(measure, chord_markers[marker])
+        marker_index += 1
     if cursor < measure_end:
         emit_rest(measure, measure_end - cursor, staff, voice)
 
@@ -341,21 +369,36 @@ def build_accompaniment_hands(leadsheet):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--leadsheet", type=Path, default=LEADSHEET)
     parser.add_argument("--output", type=Path, default=OUTPUT)
+    parser.add_argument("--title", default=None)
     parser.add_argument("--replace", action="store_true")
     args = parser.parse_args()
     if args.output.exists() and not args.replace:
         raise SystemExit(f"Refusing to overwrite {args.output}")
 
-    leadsheet = json.loads(LEADSHEET.read_text(encoding="utf-8"))
+    leadsheet = json.loads(args.leadsheet.read_text(encoding="utf-8"))
     melody = leadsheet["melody"]
     right_hand, left_hand = build_accompaniment_hands(leadsheet)
-    end_subbeat = leadsheet["sections"][-1]["end_subbeat"]
-    measure_count = (end_subbeat + STEPS_PER_BAR - 1) // STEPS_PER_BAR
+    bars = leadsheet.get("bars")
+    if bars is None:
+        end_subbeat = leadsheet["sections"][-1]["end_subbeat"]
+        measure_count = (end_subbeat + STEPS_PER_BAR - 1) // STEPS_PER_BAR
+        bars = [
+            {
+                "start_subbeat": index * STEPS_PER_BAR,
+                "end_subbeat": min((index + 1) * STEPS_PER_BAR, end_subbeat),
+                "numerator": 4,
+                "denominator": 4,
+            }
+            for index in range(measure_count)
+        ]
+    measure_count = len(bars)
 
     root = ET.Element("score-partwise", {"version": "4.0"})
     work = add(root, "work")
-    add(work, "work-title", "棠梨煎雪 - 钢琴编配")
+    title = args.title or f"{leadsheet['title']} - 钢琴编配"
+    add(work, "work-title", title)
     identification = add(root, "identification")
     add(add(identification, "encoding"), "software", "piano_cover MusicXML exporter")
     part_list = add(root, "part-list")
@@ -373,30 +416,41 @@ def main():
     chords = leadsheet["chords"]
     section_index = 0
     previous_section = None
+    previous_meter = None
     for measure_index in range(measure_count):
-        measure_start = measure_index * STEPS_PER_BAR
-        measure_end = min(measure_start + STEPS_PER_BAR, end_subbeat)
+        bar = bars[measure_index]
+        measure_start = int(bar["start_subbeat"])
+        measure_end = int(bar["end_subbeat"])
+        numerator = int(bar["numerator"])
+        denominator = int(bar["denominator"])
+        current_meter = (numerator, denominator)
         measure = add(part, "measure", attrs={"number": measure_index + 1})
-        if measure_end - measure_start < STEPS_PER_BAR:
+        expected_bar_steps = numerator * 16 // denominator
+        if measure_end - measure_start != expected_bar_steps:
             measure.set("implicit", "yes")
 
-        if measure_index == 0:
+        if measure_index == 0 or current_meter != previous_meter:
             attributes = add(measure, "attributes")
-            add(attributes, "divisions", DIVISIONS)
-            key = add(attributes, "key")
-            add(key, "fifths", 7)
-            add(key, "mode", "major")
+            if measure_index == 0:
+                add(attributes, "divisions", DIVISIONS)
+                key = add(attributes, "key")
+                key_fifths = {"C": 0, "C#": 7, "G": 1, "F": -1}.get(
+                    leadsheet["key"], 0
+                )
+                add(key, "fifths", key_fifths)
+                add(key, "mode", leadsheet["key"].split()[-1].lower())
             time = add(attributes, "time")
-            add(time, "beats", 4)
-            add(time, "beat-type", 4)
-            add(attributes, "staves", 2)
-            clef_g = add(attributes, "clef", attrs={"number": 1})
-            add(clef_g, "sign", "G")
-            add(clef_g, "line", 2)
-            add(clef_g, "clef-octave-change", -1)
-            clef_f = add(attributes, "clef", attrs={"number": 2})
-            add(clef_f, "sign", "F")
-            add(clef_f, "line", 4)
+            add(time, "beats", numerator)
+            add(time, "beat-type", denominator)
+            if measure_index == 0:
+                add(attributes, "staves", 2)
+                clef_g = add(attributes, "clef", attrs={"number": 1})
+                add(clef_g, "sign", "G")
+                add(clef_g, "line", 2)
+                clef_f = add(attributes, "clef", attrs={"number": 2})
+                add(clef_f, "sign", "F")
+                add(clef_f, "line", 4)
+            previous_meter = current_meter
 
         if measure_index and measure_index % 4 == 0:
             print_node = add(measure, "print", attrs={"new-system": "yes"})
@@ -407,30 +461,39 @@ def main():
             section_index += 1
         current_section = sections[section_index]["label"]
         if current_section != previous_section:
-            section_offset = max(
-                0, sections[section_index]["start_subbeat"] - measure_start
+            has_treble_content = any(
+                note["start_subbeat"] < measure_end
+                and note["end_subbeat"] > measure_start
+                for note in melody
             )
-            add_direction(
-                measure,
-                section_offset,
-                section=current_section,
-                tempo=leadsheet["tempo_bpm"] if measure_index == 0 else None,
-            )
+            if has_treble_content:
+                add_direction(
+                    measure,
+                    0,
+                    section=current_section,
+                    tempo=leadsheet["tempo_bpm"] if measure_index == 0 else None,
+                )
             previous_section = current_section
         elif measure_index == 0:
             add_direction(measure, 0, tempo=leadsheet["tempo_bpm"])
 
-        previous_chord_offset = 0
-        for chord in chords:
-            if measure_start <= chord["start_subbeat"] < measure_end:
-                chord_offset = chord["start_subbeat"] - measure_start
-                add_chord_label(measure, chord, chord_offset - previous_chord_offset)
-                previous_chord_offset = chord_offset
+        chord_starts = [chord["start_subbeat"] for chord in chords]
+        active_chord_index = bisect.bisect_right(chord_starts, measure_start) - 1
+        chord_markers = {}
+        if active_chord_index >= 0:
+            chord_markers[measure_start] = chords[active_chord_index]["symbol"]
+        for chord in chords[active_chord_index + 1:]:
+            if chord["start_subbeat"] >= measure_end:
+                break
+            chord_markers[chord["start_subbeat"]] = chord["symbol"]
 
         fill_staff(measure, melody, measure_start, measure_end, 1, 1, "up")
         backup = add(measure, "backup")
         add(backup, "duration", (measure_end - measure_start) * TICKS_PER_STEP)
-        fill_staff(measure, right_hand, measure_start, measure_end, 1, 2, "down")
+        fill_staff(
+            measure, right_hand, measure_start, measure_end, 1, 2, "down",
+            chord_markers=chord_markers,
+        )
         backup = add(measure, "backup")
         add(backup, "duration", (measure_end - measure_start) * TICKS_PER_STEP)
         fill_staff(measure, left_hand, measure_start, measure_end, 2, 3, "down")
@@ -443,16 +506,20 @@ def main():
     ET.indent(tree, space="  ")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     tree.write(args.output, encoding="utf-8", xml_declaration=True)
+    meter_set = sorted({
+        f"{bar['numerator']}/{bar['denominator']}" for bar in bars
+    })
     print(json.dumps({
         "output": str(args.output),
         "measures": measure_count,
+        "meters": meter_set,
         "right_hand_melody_notes": len(melody),
         "right_hand_accompaniment_notes": len(right_hand),
         "left_hand_bass_notes": len(left_hand),
         "total_notated_notes": len(melody) + len(right_hand) + len(left_hand),
         "tempo_bpm": leadsheet["tempo_bpm"],
         "key": leadsheet["key"],
-        "meter": "4/4",
+        "meter": meter_set[0] if len(meter_set) == 1 else "variable",
     }, ensure_ascii=False, indent=2))
 
 

@@ -1,0 +1,30 @@
+{
+  "title": "眉间雪",
+  "source_score": "source/sheetsage2_fullmix/score.abc",
+  "normalized_leadsheet": "leadsheet_normalized.json",
+  "style_reference": "source/style_reference/v01_120BPM.mid",
+  "duration_seconds": 315.1356666666667,
+  "tempo_bpm": 91.865,
+  "key": "C major",
+  "bars": 122,
+  "meter_counts": {
+    "1/4": 1,
+    "2/4": 1,
+    "3/4": 1,
+    "4/4": 118,
+    "9/8": 1
+  },
+  "source_melody_notes": 561,
+  "note_sources": {
+    "vocal": 482,
+    "instrumental": 79
+  },
+  "chords": 151,
+  "sections": 11,
+  "grid_end_subbeat": 1930,
+  "right_hand_accompaniment_notes": 714,
+  "left_hand_bass_notes": 239,
+  "total_notated_notes": 1514,
+  "output_musicxml": "眉间雪_钢琴谱.musicxml",
+  "arrangement": "Retain all SheetSage2 melody notes; right hand carries melody and broken-chord fill, left hand plays alternating bass."
+}

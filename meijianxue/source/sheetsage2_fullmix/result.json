@@ -1,0 +1,63 @@
+{
+  "audio": "\u7709\u95f4\u96ea_L.ogg",
+  "duration_seconds": 315.1356666666667,
+  "prompts": [
+    "timestamp",
+    "downbeat_meter",
+    "structure",
+    "key",
+    "chord_full",
+    "melody_full"
+  ],
+  "preset": "default",
+  "melody_only": false,
+  "dtype": "fp32",
+  "window_seconds": 300.0,
+  "overlap_seconds": 200.0,
+  "lookahead_seconds": 100.0,
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 300.0,
+      "accept_start": 0.0,
+      "accept_end": 200.0,
+      "prefix_end": 0.0,
+      "generation_stop": 200.0,
+      "window_index": 0,
+      "prefix_tokens": 0,
+      "tokens": 1935,
+      "events": 476,
+      "accepted_events": 475,
+      "elapsed_seconds": 22.70836597995367
+    },
+    {
+      "start": 15.13566666666668,
+      "end": 315.1356666666667,
+      "accept_start": 200.0,
+      "accept_end": 315.1356666666667,
+      "prefix_end": 200.0,
+      "generation_stop": null,
+      "window_index": 1,
+      "prefix_tokens": 1775,
+      "tokens": 2891,
+      "events": 707,
+      "accepted_events": 269,
+      "elapsed_seconds": 15.386508365045302
+    }
+  ],
+  "elapsed_seconds": 40.30274428403936,
+  "warnings": [],
+  "peak_gpu_mib": 3382.33642578125,
+  "melody_notes": 561,
+  "vocal_notes": 482,
+  "instrumental_notes": 79,
+  "events": 744,
+  "abc_measures": 123,
+  "abc_error": null,
+  "diagnostics": [
+    "measure 1: inferred 2/4 from downbeat span; declared numerators were [4, 4]",
+    "measure 9: inferred 3/4 from downbeat span; declared numerators were [4, 4, 4]",
+    "measure 24: inferred 1/4 from downbeat span; declared numerators were [4]",
+    "measure 122: padded final 1/4 span to declared 4/4 with trailing rest"
+  ]
+}
