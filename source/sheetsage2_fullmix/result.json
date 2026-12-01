@@ -1,0 +1,49 @@
+{
+  "audio": "\u68e0\u68a8\u714e\u96ea.mp3",
+  "duration_seconds": 245.76108333333335,
+  "prompts": [
+    "timestamp",
+    "downbeat_meter",
+    "structure",
+    "key",
+    "chord_full",
+    "melody_full"
+  ],
+  "preset": "default",
+  "melody_only": false,
+  "dtype": "fp32",
+  "window_seconds": 300.0,
+  "overlap_seconds": 200.0,
+  "lookahead_seconds": 100.0,
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 245.76108333333335,
+      "accept_start": 0.0,
+      "accept_end": 245.76108333333335,
+      "prefix_end": 0.0,
+      "generation_stop": null,
+      "window_index": 0,
+      "prefix_tokens": 0,
+      "tokens": 2395,
+      "events": 572,
+      "accepted_events": 572,
+      "elapsed_seconds": 51.03853295597946
+    }
+  ],
+  "elapsed_seconds": 52.82642069802387,
+  "warnings": [],
+  "peak_gpu_mib": 3370.36669921875,
+  "melody_notes": 462,
+  "vocal_notes": 359,
+  "instrumental_notes": 103,
+  "events": 572,
+  "abc_measures": 95,
+  "abc_error": null,
+  "diagnostics": [
+    "measure 27: inferred 3/4 from downbeat span; declared numerators were [4, 4, 4]",
+    "measure 32: inferred 1/4 from downbeat span; declared numerators were [4]",
+    "measure 80: inferred 2/4 from downbeat span; declared numerators were [4, 4]",
+    "measure 94: padded final 2/4 span to declared 4/4 with trailing rest"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "source_melody_midi": "source/sheetsage2_fullmix/melody_vocal.mid",
+  "source_instrumental_midi": "source/sheetsage2_fullmix/melody_instrumental.mid",
+  "source_chord_lab": "source/sheetsage2_fullmix/chord.lab",
+  "source_beat_lab": "source/sheetsage2_fullmix/beat.lab",
+  "source_accompaniment_score": "source/sheetsage2_accompaniment",
+  "reference_style_midi": "source/style_reference_v01.mid",
+  "input_sha256": {
+    "melody_vocal.mid": "bc503dee7df5dc82a9080f9f6010b9eb987db68d0a506746f21eca05bed996c3",
+    "melody_instrumental.mid": "0e424c22b19c53c01bf9c46a8d2ff283f2e0849d282970e11b5791f1ce767138",
+    "chord.lab": "ae00798d6222bb63007764220565e04b7da106f7cf1db56569b782527276f320",
+    "beat.lab": "994db9d811ea870ff650105b68bb7eae18c4c22b10051ab3f3424ddf25af2a07",
+    "structure.lab": "23c8200dda3d363cdcd4e4d666d7d24317b54d78392876b1562ea7d92adb7056",
+    "result.json": "71fbbcf21c08d89556fe092b1d80cc63c39c08641bebcd0d098429215947bedc",
+    "style_reference_v01.mid": "bf730f8a39b78aec8b41912c566a1b3abb30fbaf0d51e3b9e40682f3541296b9"
+  },
+  "tempo_bpm": 90.942,
+  "tempo_basis": "median beat estimate 90.909 BPM, adjusted slightly to align the full-song end with the final eighth-note grid position",
+  "source_duration_seconds": 245.76108333333335,
+  "meter": "4/4",
+  "key": "C# major",
+  "quantization": "1/16 note; one beat is four subbeats",
+  "melody_notes_retained": 398,
+  "melody_source_counts": {
+    "vocal": 359,
+    "interlude_instrumental": 39
+  },
+  "arpeggio_notes": 737,
+  "total_notes": 1135,
+  "pitch_range": [
+    37,
+    94
+  ],
+  "song_beats": 372.5,
+  "midi_duration_seconds": 245.761,
+  "style_reference_notes": 1500,
+  "style_reference_beats": 452.002,
+  "style_reference_notes_per_beat": 3.319,
+  "output": "棠梨煎雪_简易钢琴编配.mid",
+  "arrangement": "Vocal melody outside the interlude; SheetSage2 instrumental melody during the interlude. Eighth-note broken chords with alternating bass; chorus velocities are stronger."
+}
